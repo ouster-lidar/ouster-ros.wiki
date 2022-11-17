@@ -2,4 +2,4 @@
 ouster-ros project wiki
 =======================
 
-`Guide contents <./docs/index.rst>`_
+`Guide contents <https://github.com/ouster-lidar/ouster-ros/wiki/index>`_
